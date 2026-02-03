@@ -1,0 +1,3 @@
+We use a custom variant where a square does not equal victory
+You enter coordinates as xy, it is a 5x5 grid starting at 0 going to 4, x represents rows and y represents collums
+https://www.di.fc.ul.pt/~jpn/gv/teeko.htm#:~:text=The%20game%20starts%20in%20an,orthogonal%20or%20diagonal%20empty%20cell.

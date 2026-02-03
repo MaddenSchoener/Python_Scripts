@@ -1,0 +1,17 @@
+       M       
+      M M      
+      M M      
+     M   M     
+     M   M     
+MMMMM     MMMMM
+M             M
+ M   M   M   M 
+  M         M  
+   M M   M M   
+   M  MMM  M   
+  M         M  
+  M         M  
+ M     M     M 
+ M   MM MM   M 
+M  MM     MM  M
+MMM         MMM
